@@ -8,6 +8,7 @@ const cowSchema = new mongoose.Schema({
     matingDate: { type: Date },
     cost: { type: Number, required: true },
     healthStatus: { type: String, default: 'Healthy' },
+    buyingDate: { type: Date }, // optional buying date
     imageUrl: { type: String } // optional image URL for cow
 }, { timestamps: true });
 
