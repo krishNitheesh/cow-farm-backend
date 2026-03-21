@@ -6,7 +6,8 @@ const milkEntrySchema = new mongoose.Schema({
     quantity: { type: Number, required: true }, // in liters
     rate: { type: Number, required: true }, // rate at time of sale
     totalPrice: { type: Number, required: true },
-    date: { type: Date, default: Date.now }
+    date: { type: Date, default: Date.now },
+    session: { type: String, enum: ['Morning', 'Evening'], default: 'Morning' }
 }, { timestamps: true });
 
 module.exports = mongoose.model('MilkEntry', milkEntrySchema);
